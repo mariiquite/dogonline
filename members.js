@@ -9,7 +9,12 @@ const members = [
       description: "friend code: T4D3M6D8",
       buttonUrl: "https://mariiquite.neocities.org/assets/img/mariiquite.png"
     },
-
+    {
+      url: "https://princessmaker.neocities.org/",
+      title: "plogie",
+      description: "friend code: W4W4J5C4",
+      buttonUrl: "./assets/buttons/fujoshiJunction.gif"
+    },
     //ADD MEMBERS HERE!!
 
 
